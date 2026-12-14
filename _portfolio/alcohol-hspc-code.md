@@ -6,7 +6,7 @@
 
    Analysis code for the manuscript *Chronic alcohol exposure drives inflammaging and transposon derepression in hematopoietic stem progenitor cells* (Yuda et al.).
 
-   **Repository:** [github.com/YOUR-USER/YOUR-REPO](https://github.com/RidzkyYuda/Murine-HSPC-CellReports-codes/tree/main)
+   **Repository:** [github.com/Murine-HSPC-CellReports-codes](https://github.com/RidzkyYuda/Murine-HSPC-CellReports-codes/tree/main)
 
    **Preprint:** [bioRxiv](https://doi.org/10.64898/2025.12.25.696246)
 
